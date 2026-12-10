@@ -2,8 +2,11 @@
   "name": "vedant-sawant-portfolio",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "scripts": {
     "start": "python3 -m http.server 3000",
-    "build": "echo \"Static site: no build step required\""
+    "layout": "node scripts/build-layout.mjs",
+    "layout:check": "node scripts/build-layout.mjs --check",
+    "build": "node scripts/build-layout.mjs"
   }
 }

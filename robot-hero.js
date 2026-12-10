@@ -217,29 +217,33 @@ function createRobot() {
     upperArm.position.y = -0.5;
     arm.add(upperArm);
 
+    // Forearm + hand pivot at the elbow so the arm can bend (used by the wave).
+    const lower = new THREE.Group();
+    lower.position.y = -0.92;
+    arm.add(lower);
+
     const elbow = new THREE.Mesh(new THREE.SphereGeometry(0.15, 18, 18), accentMaterial);
-    elbow.position.y = -0.92;
-    arm.add(elbow);
+    lower.add(elbow);
 
     const forearm = panel(0.28, 0.5, 0.3, shellMaterial);
-    forearm.position.y = -1.18;
-    arm.add(forearm);
+    forearm.position.y = -0.26;
+    lower.add(forearm);
 
     const hand = new THREE.Mesh(new THREE.SphereGeometry(0.2, 22, 22), darkPanelMaterial);
-    hand.position.y = -1.5;
-    arm.add(hand);
+    hand.position.y = -0.58;
+    lower.add(hand);
 
     const handAccent = new THREE.Mesh(new THREE.SphereGeometry(0.07, 18, 18), glowMaterial);
-    handAccent.position.set(0, -1.5, 0.18);
-    arm.add(handAccent);
+    handAccent.position.set(0, -0.58, 0.18);
+    lower.add(handAccent);
 
-    return arm;
+    return { arm, lower };
   };
 
-  const leftArm = buildArm(-1);
+  const { arm: leftArm } = buildArm(-1);
   root.add(leftArm);
 
-  const rightArm = buildArm(1);
+  const { arm: rightArm, lower: rightForearm } = buildArm(1);
   root.add(rightArm);
 
   // Hip bar
@@ -286,6 +290,7 @@ function createRobot() {
     antennaTip,
     leftArm,
     rightArm,
+    rightForearm,
     heart,
     cheekLeft,
     cheekRight,
@@ -427,6 +432,7 @@ export function initRobotHero(host) {
   };
 
   let waveTimer = 0;
+  let waveElapsed = 0;
   let bounce = 0;
   let hoverStrength = 0;
 
@@ -487,8 +493,23 @@ export function initRobotHero(host) {
     event.preventDefault();
   });
 
+  // True when the pointer is outside the round robot frame (the shell clips to a circle).
+  const outsideCircle = (event) => {
+    const rect = host.getBoundingClientRect();
+    const radius = Math.min(rect.width, rect.height) / 2;
+    const dx = event.clientX - (rect.left + rect.width / 2);
+    const dy = event.clientY - (rect.top + rect.height / 2);
+    return dx * dx + dy * dy > radius * radius;
+  };
+
   canvas.addEventListener("pointermove", (event) => {
     if (!drag.active) return;
+    // Stop dragging once the pointer leaves the circle, or if the button was released
+    // somewhere we never heard about (e.g. outside the window).
+    if (outsideCircle(event) || (event.pointerType === "mouse" && event.buttons === 0)) {
+      endDrag(event);
+      return;
+    }
     const dx = event.clientX - drag.lastX;
     const dy = event.clientY - drag.lastY;
     drag.lastX = event.clientX;
@@ -503,7 +524,7 @@ export function initRobotHero(host) {
     }
   });
 
-  const endDrag = (event) => {
+  function endDrag(event) {
     if (!drag.active) return;
     drag.active = false;
     setCursor("grab");
@@ -515,36 +536,41 @@ export function initRobotHero(host) {
       /* noop */
     }
     drag.pointerId = null;
-  };
+  }
 
   canvas.addEventListener("pointerup", (event) => {
     const wasDrag = drag.moved;
     endDrag(event);
     if (!wasDrag) {
+      if (waveTimer <= 0) waveElapsed = 0;
       waveTimer = 1.6;
       bounce = 0.45;
     }
   });
 
   canvas.addEventListener("pointercancel", endDrag);
+  canvas.addEventListener("lostpointercapture", endDrag);
+  window.addEventListener("pointerup", endDrag);
+  window.addEventListener("blur", () => endDrag());
 
   canvas.addEventListener("dblclick", () => {
+    if (waveTimer <= 0) waveElapsed = 0;
     waveTimer = 2.4;
     bounce = 0.7;
   });
 
-  canvas.addEventListener("wheel", (event) => {
-    if (!pointer.inside) return;
-    event.preventDefault();
-    const next = clamp(stage.scale.x + event.deltaY * -0.0008, 0.62, 1.05);
-    stage.scale.setScalar(next);
-  }, { passive: false });
-
   const clock = new THREE.Clock();
 
+  let frameId = 0;
+  let onScreen = true;
+  let lastRotY = 0;
+  const TAU = Math.PI * 2;
+
   const animate = () => {
-    const elapsed = clock.getElapsedTime();
-    const dt = clock.getDelta();
+    // getDelta() also advances elapsedTime. (Calling getElapsedTime() first made dt ~0,
+    // so the wave timer never ran down and the arm stayed raised after the first click.)
+    const dt = Math.min(clock.getDelta(), 0.1);
+    const elapsed = clock.elapsedTime;
     const motionScale = reducedMotion.matches ? 0.3 : 1;
 
     pointer.x = lerp(pointer.x, pointer.targetX, 0.08);
@@ -557,6 +583,15 @@ export function initRobotHero(host) {
       drag.velX *= 0.93;
       drag.velY *= 0.93;
     }
+
+    // How far the body turned this frame (0 while the robot is held still).
+    const spinStep = drag.rotY - lastRotY;
+    // Keep the body angle within one turn; a full turn looks identical, and an
+    // unbounded angle is what let the head drift until it faced backwards.
+    if (Math.abs(drag.rotY) > Math.PI) {
+      drag.rotY = ((drag.rotY + Math.PI) % TAU + TAU) % TAU - Math.PI;
+    }
+    lastRotY = drag.rotY;
 
     hoverStrength = lerp(hoverStrength, pointer.inside ? 1 : 0, 0.08);
 
@@ -571,7 +606,8 @@ export function initRobotHero(host) {
     robot.root.rotation.x = drag.rotX - 0.04 + pointer.y * 0.08;
     robot.root.position.y = Math.sin(elapsed * 1.6) * 0.08 * motionScale + bounce;
 
-    const headYaw = pointer.x * 0.55 - drag.rotY * 0.25;
+    // Head lags slightly behind the spin, capped so it can never turn around.
+    const headYaw = clamp(pointer.x * 0.55 - spinStep * 8, -0.7, 0.7);
     const headPitch = -pointer.y * 0.32 - drag.rotX * 0.2;
     robot.head.rotation.y = lerp(robot.head.rotation.y, headYaw, 0.12);
     robot.head.rotation.x = lerp(robot.head.rotation.x, headPitch, 0.12);
@@ -596,13 +632,19 @@ export function initRobotHero(host) {
     robot.leftArm.rotation.z = -0.18 + Math.sin(elapsed * 1.3) * 0.05 * motionScale;
     robot.leftArm.rotation.x = Math.sin(elapsed * 0.9) * 0.04 * motionScale;
 
+    // Wave: lift the upper arm out to the side (positive z swings the right arm
+    // outward), bend the forearm up at the elbow, and swing only the forearm.
+    // Keeps the hand outside the body and inside the round frame.
     if (waveTimer > 0) {
-      const phase = (1.6 - Math.min(1.6, waveTimer)) * 6;
-      robot.rightArm.rotation.z = lerp(robot.rightArm.rotation.z, -2.0 + Math.sin(phase) * 0.45, 0.18);
-      robot.rightArm.rotation.x = Math.cos(phase) * 0.2;
+      waveElapsed += dt;
+      const swing = Math.sin(waveElapsed * 9);
+      robot.rightArm.rotation.z = lerp(robot.rightArm.rotation.z, 1.1 + swing * 0.06, 0.18);
+      robot.rightArm.rotation.x = lerp(robot.rightArm.rotation.x, 0, 0.18);
+      robot.rightForearm.rotation.z = lerp(robot.rightForearm.rotation.z, 1.55 + swing * 0.4, 0.22);
     } else {
       robot.rightArm.rotation.z = lerp(robot.rightArm.rotation.z, 0.18 + Math.sin(elapsed * 1.6) * 0.06 * motionScale, 0.1);
       robot.rightArm.rotation.x = lerp(robot.rightArm.rotation.x, Math.sin(elapsed * 1.1) * 0.05 * motionScale, 0.1);
+      robot.rightForearm.rotation.z = lerp(robot.rightForearm.rotation.z, 0, 0.12);
     }
 
     const wobbleSpeed = drag.active ? 5 : 2.4;
@@ -617,10 +659,31 @@ export function initRobotHero(host) {
     platform.innerRing.rotation.z -= 0.02 * motionScale;
 
     renderer.render(scene, camera);
-    window.requestAnimationFrame(animate);
+    frameId = window.requestAnimationFrame(animate);
   };
+
+  // Only animate while the robot is visible and the tab is in the foreground.
+  const syncRunning = () => {
+    const shouldRun = onScreen && document.visibilityState === "visible";
+    if (shouldRun && !frameId) {
+      clock.getDelta(); // drop the paused gap so motion resumes smoothly
+      frameId = window.requestAnimationFrame(animate);
+    } else if (!shouldRun && frameId) {
+      window.cancelAnimationFrame(frameId);
+      frameId = 0;
+    }
+  };
+
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(([entry]) => {
+      onScreen = entry.isIntersecting;
+      syncRunning();
+    }).observe(host);
+  }
+  document.addEventListener("visibilitychange", syncRunning);
 
   host.classList.add("robot-ready");
   host.dataset.robotReady = "true";
-  animate();
+  clock.getDelta();
+  frameId = window.requestAnimationFrame(animate);
 }

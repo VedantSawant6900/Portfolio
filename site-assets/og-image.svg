@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <!-- Source for og-image.png (link previews). Re-render with:
+       rsvg-convert -w 1200 -h 630 site-assets/og-image.svg -o site-assets/og-image.png -->
+  <defs>
+    <radialGradient id="bg" cx="18%" cy="0%" r="95%">
+      <stop offset="0%" stop-color="#0e3a4a"/>
+      <stop offset="45%" stop-color="#0a1426"/>
+      <stop offset="100%" stop-color="#060a14"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="28%" cy="20%" r="78%">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="42%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#07111f"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="52%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#facc15"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect x="0" y="618" width="1200" height="12" fill="url(#ring)"/>
+
+  <g transform="translate(965 300)">
+    <circle r="150" fill="url(#glow)"/>
+    <circle r="150" fill="none" stroke="url(#ring)" stroke-width="10"/>
+    <text y="40" text-anchor="middle" font-family="Inter, Helvetica Neue, Arial, sans-serif"
+          font-size="104" font-weight="800" letter-spacing="4" fill="#f8fafc">VS</text>
+  </g>
+
+  <g font-family="Inter, Helvetica Neue, Arial, sans-serif">
+    <text x="88" y="150" font-size="26" font-weight="600" letter-spacing="5" fill="#5eead4">PORTFOLIO</text>
+    <text x="88" y="250" font-size="84" font-weight="800" fill="#f8fafc">Vedant Sawant</text>
+    <text x="88" y="318" font-size="34" font-weight="500" fill="#cbd5e1">Software Engineer · LLM, Data &amp; Backend</text>
+    <text x="88" y="400" font-size="26" fill="#94a3b8">LLM apps · RAG · Databricks · FastAPI · AWS</text>
+    <text x="88" y="440" font-size="26" fill="#94a3b8">Software Developer at NxtPlay · Penn State M.S. CSE</text>
+  </g>
+</svg>
