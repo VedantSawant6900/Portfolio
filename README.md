@@ -31,16 +31,15 @@ http://localhost:3000
 
 ## Project Structure
 
-- `index.html` — homepage
-- `experience/`, `projects/`, `certifications/`, `education/`, `contact/` — section pages
+- `index.html` — home: intro, current work, current role, education, personal projects, contact
+- `projects/` (Case studies), `personal-projects/` (Projects), `experience/`, `education/` (degrees and certifications), `contact/` — section pages
+- `terminal/` — hidden terminal easter egg (linked from the footer, not indexed); behavior in `site-assets/contact.js`
 - `404.html` — not-found page (Netlify serves it for unknown paths)
-- `site-assets/base.css` — prebuilt Tailwind utility styles
-- `site-assets/vedant-home-overrides.css` — site theme and custom components
-- `site-assets/fonts/` — self-hosted Inter (latin, variable weight)
-- `site-assets/icons/`, `site-assets/og-image.png` — app icons and the link-preview card (`og-image.svg` is its source)
-- `images/` — project artwork (WebP)
-- `robot-hero.js` — animated 3D hero model (Three.js)
-- `portfolio.js` — shared page behavior: page transition, mobile menu, skill tabs, robot loader
+- `_redirects` — Netlify redirect for the retired `/certifications/` page (now a section of `/education/`)
+- `site-assets/site.css` — all site styles ("Lineage" design: purple palette with a hand-drawn doodle layer); follows the system light/dark setting, with a header toggle
+- `site-assets/site.js` — theme toggle, mobile menu, the animated career graph on the home page, San Francisco clock, copy-email button
+- Fonts (Space Grotesk, IBM Plex Sans, IBM Plex Mono, Caveat for handwritten notes) load from Google Fonts
+- `site-assets/favicon.svg`, `site-assets/icons/`, `site-assets/og-image.png` — icons and the link-preview card (`og-image.svg` is its source)
 - `scripts/build-layout.mjs` — keeps shared page regions, `sitemap.xml` and `robots.txt` in sync
 
 ## Shared layout

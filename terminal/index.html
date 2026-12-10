@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Terminal | Vedant Sawant</title>
+    <meta name="description" content="A small terminal easter egg on Vedant Sawant's site.">
+    <!-- @layout:head -->
+    <meta name="author" content="Vedant Sawant">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#13101c" media="(prefers-color-scheme: dark)">
+    <meta name="robots" content="noindex">
+    <link rel="manifest" href="../site.webmanifest">
+    <link rel="icon" href="../site-assets/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="../site-assets/icons/icon-192.png" type="image/png" sizes="192x192">
+    <link rel="apple-touch-icon" href="../site-assets/icons/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@500;600;700&display=swap">
+    <link rel="stylesheet" href="../site-assets/site.css?v=63">
+    <script>(function(){try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+    <!-- /@layout:head -->
+  </head>
+  <body>
+    <!-- @layout:header -->
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="../"><span class="brand-mark" aria-hidden="true">VS</span><span class="brand-name">Vedant Sawant</span></a>
+        <nav class="site-nav" aria-label="Main">
+          <a href="../">Home</a>
+          <a href="../projects/">Case studies</a>
+          <a href="../personal-projects/">Projects</a>
+          <a href="../experience/">Experience</a>
+          <a href="../education/">Education</a>
+          <a href="../contact/">Contact</a>
+          <a href="../site-assets/Vedant_Sawant_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        </nav>
+        <button type="button" class="icon-button theme-toggle" aria-label="Switch color theme"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="icon-sun"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="icon-moon"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg></button>
+        <button type="button" class="icon-button menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="icon-menu"><line x1="4" x2="20" y1="7" y2="7"></line><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="17" y2="17"></line></svg><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="icon-close"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button>
+      </div>
+      <nav id="mobile-nav" class="mobile-nav wrap" aria-label="Main" hidden>
+        <a href="../">Home</a>
+        <a href="../projects/">Case studies</a>
+        <a href="../personal-projects/">Projects</a>
+        <a href="../experience/">Experience</a>
+        <a href="../education/">Education</a>
+        <a href="../contact/">Contact</a>
+        <a href="../site-assets/Vedant_Sawant_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </nav>
+    </header>
+    <!-- /@layout:header -->
+    <main id="main" class="page wrap" data-contact data-email="vedant.sawant.6900@gmail.com" data-phone="+1 (814)-280-8278" data-phone-href="tel:+18142808278">
+      <header class="page-head">
+        <p class="eyebrow">Terminal</p>
+        <h1>&gt;_ for the <span class="marker">curious</span>.</h1>
+        <p class="page-lede prose">Type <code>help</code>, or tap a command below. The plain version lives on the <a href="../contact/">contact page</a>.</p>
+      </header>
+
+      <div class="term" aria-labelledby="term-title">
+      <div class="term-bar">
+      <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <h2 id="term-title" class="term-title">vedant@portfolio: ~</h2>
+      </div>
+      <div id="term-screen" class="term-screen" role="log" aria-live="polite" aria-label="Terminal output"></div>
+      <form id="term-form" class="term-input-row" autocomplete="off">
+      <label for="term-input" class="visually-hidden">Type a command</label>
+      <span class="term-prompt" aria-hidden="true">$</span>
+      <input id="term-input" type="text" spellcheck="false" autocapitalize="off" placeholder="type help and press Enter">
+      </form>
+      <div class="term-chips" aria-label="Quick commands"><button type="button" class="term-chip" data-run="help">help</button><button type="button" class="term-chip" data-run="whoami">whoami</button><button type="button" class="term-chip" data-run="email">email</button><button type="button" class="term-chip" data-run="resume">resume</button><button type="button" class="term-chip" data-run="linkedin">linkedin</button><button type="button" class="term-chip" data-run="github">github</button><button type="button" class="term-chip" data-run="phone">phone</button><button type="button" class="term-chip" data-run="sudo hire vedant">sudo hire vedant</button></div>
+      </div>
+      <script src="../site-assets/contact.js?v=63" defer></script>
+    </main>
+    <!-- @layout:footer -->
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p class="footer-status"><span class="status-dot" aria-hidden="true"></span>San Francisco<span class="footer-clock" data-clock></span></p>
+        <p class="footer-links">
+          <a href="https://www.linkedin.com/in/vedantsawant6900/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/VedantSawant6900" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="../site-assets/Vedant_Sawant_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+          <a class="footer-quiet" href="../terminal/" title="Open the terminal">&gt;_</a>
+        </p>
+        <p class="footer-copy">&copy; 2026 Vedant Sawant</p>
+      </div>
+    </footer>
+    <!-- /@layout:footer -->
+    <!-- @layout:scripts -->
+    <script src="../site-assets/site.js?v=63" defer></script>
+    <!-- /@layout:scripts -->
+  </body>
+</html>

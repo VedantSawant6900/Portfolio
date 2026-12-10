@@ -1,137 +1,327 @@
 <!DOCTYPE html>
-<html lang="en" class="dark" style="color-scheme: dark;">
+<html lang="en">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Projects | Vedant Sawant</title>
-    <meta name="description" content="Vedant Sawant projects: an agentic RAG assistant, a live meeting copilot, and a reinforcement learning maze solver.">
+    <title>Case studies | Vedant Sawant</title>
+    <meta name="description" content="Case studies from Vedant Sawant: an AI proposal builder and LLM tariff classifier on AWS, healthcare data pipelines and agents on Databricks, and pharmacy automation systems.">
     <!-- @layout:head -->
     <meta name="author" content="Vedant Sawant">
-    <meta name="theme-color" content="#080c16">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#13101c" media="(prefers-color-scheme: dark)">
     <link rel="canonical" href="https://vedants6900.netlify.app/projects/">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Vedant Sawant Portfolio">
+    <meta property="og:site_name" content="Vedant Sawant">
     <meta property="og:locale" content="en_US">
     <meta property="og:url" content="https://vedants6900.netlify.app/projects/">
-    <meta property="og:title" content="Projects | Vedant Sawant">
-    <meta property="og:description" content="Vedant Sawant projects: an agentic RAG assistant, a live meeting copilot, and a reinforcement learning maze solver.">
+    <meta property="og:title" content="Case studies | Vedant Sawant">
+    <meta property="og:description" content="Case studies from Vedant Sawant: an AI proposal builder and LLM tariff classifier on AWS, healthcare data pipelines and agents on Databricks, and pharmacy automation systems.">
     <meta property="og:image" content="https://vedants6900.netlify.app/site-assets/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Vedant Sawant, Software Engineer: LLM, Data &amp; Backend">
+    <meta property="og:image:alt" content="Vedant Sawant, software engineer">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Projects | Vedant Sawant">
-    <meta name="twitter:description" content="Vedant Sawant projects: an agentic RAG assistant, a live meeting copilot, and a reinforcement learning maze solver.">
+    <meta name="twitter:title" content="Case studies | Vedant Sawant">
+    <meta name="twitter:description" content="Case studies from Vedant Sawant: an AI proposal builder and LLM tariff classifier on AWS, healthcare data pipelines and agents on Databricks, and pharmacy automation systems.">
     <meta name="twitter:image" content="https://vedants6900.netlify.app/site-assets/og-image.png">
     <link rel="manifest" href="../site.webmanifest">
-    <link rel="icon" href="../site-assets/vs-avatar.svg" type="image/svg+xml">
+    <link rel="icon" href="../site-assets/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="../site-assets/icons/icon-192.png" type="image/png" sizes="192x192">
     <link rel="apple-touch-icon" href="../site-assets/icons/apple-touch-icon.png">
-    <link rel="preload" href="../site-assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="../site-assets/base.css?v=27">
-    <link rel="stylesheet" href="../site-assets/vedant-home-overrides.css?v=27">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@500;600;700&display=swap">
+    <link rel="stylesheet" href="../site-assets/site.css?v=63">
+    <script>(function(){try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}})();</script>
     <!-- /@layout:head -->
   </head>
-  <body class="__className_f07e2c page-shell">
+  <body>
     <!-- @layout:header -->
     <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header sticky top-0 z-50 w-full border-b border-border/20 bg-background/40 backdrop-blur-xl supports-[backdrop-filter]:bg-background/20">
-      <div class="container flex h-16 items-center justify-between">
-        <a class="text-xl font-bold hover:text-primary transition-colors" href="../">Vedant Sawant</a>
-        <nav class="hidden md:flex items-center gap-1" aria-label="Main">
-          <a title="Home" aria-label="Home" class="inline-flex items-center justify-center gap-1.5 rounded-md px-3 py-2 text-sm font-medium transition-smooth text-muted-foreground hover:text-foreground hover:bg-muted/50" href="../"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-house h-4 w-4"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg><span class="hidden lg:inline">Home</span></a>
-          <a title="Experience" aria-label="Experience" class="inline-flex items-center justify-center gap-1.5 rounded-md px-3 py-2 text-sm font-medium transition-smooth text-muted-foreground hover:text-foreground hover:bg-muted/50" href="../experience"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-briefcase h-4 w-4"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path><rect width="20" height="14" x="2" y="6" rx="2"></rect></svg><span class="hidden lg:inline">Experience</span></a>
-          <a title="Projects" aria-label="Projects" class="inline-flex items-center justify-center gap-1.5 rounded-md px-3 py-2 text-sm font-medium transition-smooth bg-primary/10 text-primary" href="../projects" aria-current="page"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-code h-4 w-4"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg><span class="hidden lg:inline">Projects</span></a>
-          <a title="Certifications" aria-label="Certifications" class="inline-flex items-center justify-center gap-1.5 rounded-md px-3 py-2 text-sm font-medium transition-smooth text-muted-foreground hover:text-foreground hover:bg-muted/50" href="../certifications"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-file-text h-4 w-4"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg><span class="hidden lg:inline">Certifications</span></a>
-          <a title="Education" aria-label="Education" class="inline-flex items-center justify-center gap-1.5 rounded-md px-3 py-2 text-sm font-medium transition-smooth text-muted-foreground hover:text-foreground hover:bg-muted/50" href="../education"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-graduation-cap h-4 w-4"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg><span class="hidden lg:inline">Education</span></a>
-          <a title="Contact" aria-label="Contact" class="inline-flex items-center justify-center gap-1.5 rounded-md px-3 py-2 text-sm font-medium transition-smooth text-muted-foreground hover:text-foreground hover:bg-muted/50" href="../contact"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-mail h-4 w-4"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg><span class="hidden lg:inline">Contact</span></a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="../"><span class="brand-mark" aria-hidden="true">VS</span><span class="brand-name">Vedant Sawant</span></a>
+        <nav class="site-nav" aria-label="Main">
+          <a href="../">Home</a>
+          <a href="../projects/" aria-current="page">Case studies</a>
+          <a href="../personal-projects/">Projects</a>
+          <a href="../experience/">Experience</a>
+          <a href="../education/">Education</a>
+          <a href="../contact/">Contact</a>
+          <a href="../site-assets/Vedant_Sawant_Resume.pdf" target="_blank" rel="noopener">Resume</a>
         </nav>
-        <a class="header-resume" href="../site-assets/Vedant_Sawant_Resume.pdf" target="_blank" rel="noopener">Resume</a>
-        <button type="button" class="mobile-nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="icon-menu h-5 w-5"><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="icon-close h-5 w-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button>
+        <button type="button" class="icon-button theme-toggle" aria-label="Switch color theme"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="icon-sun"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="icon-moon"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg></button>
+        <button type="button" class="icon-button menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="icon-menu"><line x1="4" x2="20" y1="7" y2="7"></line><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="17" y2="17"></line></svg><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="icon-close"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button>
       </div>
-      <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
-        <a class="mobile-nav-link" href="../"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-house h-4 w-4"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg><span>Home</span></a>
-        <a class="mobile-nav-link" href="../experience"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-briefcase h-4 w-4"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path><rect width="20" height="14" x="2" y="6" rx="2"></rect></svg><span>Experience</span></a>
-        <a class="mobile-nav-link is-active" href="../projects" aria-current="page"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-code h-4 w-4"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg><span>Projects</span></a>
-        <a class="mobile-nav-link" href="../certifications"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-file-text h-4 w-4"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg><span>Certifications</span></a>
-        <a class="mobile-nav-link" href="../education"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-graduation-cap h-4 w-4"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg><span>Education</span></a>
-        <a class="mobile-nav-link" href="../contact"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-mail h-4 w-4"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg><span>Contact</span></a>
-        <a class="mobile-nav-link mobile-nav-resume" href="../site-assets/Vedant_Sawant_Resume.pdf" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-file-text h-4 w-4"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg><span>Resume (PDF)</span></a>
+      <nav id="mobile-nav" class="mobile-nav wrap" aria-label="Main" hidden>
+        <a href="../">Home</a>
+        <a href="../projects/" aria-current="page">Case studies</a>
+        <a href="../personal-projects/">Projects</a>
+        <a href="../experience/">Experience</a>
+        <a href="../education/">Education</a>
+        <a href="../contact/">Contact</a>
+        <a href="../site-assets/Vedant_Sawant_Resume.pdf" target="_blank" rel="noopener">Resume</a>
       </nav>
     </header>
     <!-- /@layout:header -->
+    <main id="main" class="page wrap">
+      <header class="page-head">
+        <p class="eyebrow">Case studies</p>
+        <h1>Systems I&rsquo;ve <span class="marker">built</span>.</h1>
+        <p class="page-lede">Seven systems I&rsquo;ve built or am building. Open any one to see it as the pipeline it is: what goes in, what happens to it, and what comes out.</p>
+      </header>
 
-    <div class="min-h-screen bg-gradient-to-br from-background via-background to-muted/20 relative overflow-hidden">
-      <main id="main" class="container relative z-10 py-16">
-        <section class="mb-14 text-center">
-          <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-5">Projects</h1>
-          <p class="text-lg md:text-xl text-muted-foreground max-w-4xl mx-auto leading-relaxed">
-            LLM applications and machine learning work, from a retrieval-augmented assistant and a live meeting copilot to reinforcement learning.
-          </p>
-        </section>
-
-        <section class="project-grid-featured grid gap-6 md:grid-cols-3 mb-16">
-          <article id="agentic-rag" class="project-card glass-card dark:glass-card-dark rounded-2xl p-7">
-            <img class="project-thumb" src="../images/agentic-rag.svg" alt="Diagram: documents flow into a vector store, an agent routes the query, and a grounded answer comes back" width="800" height="800" loading="lazy" decoding="async">
-            <div class="cert-badge">LLM &middot; RAG</div>
-            <h2>Agentic RAG Assistant</h2>
-            <p>FastAPI assistant over custom documents with ingestion, chunking, embeddings, Supabase pgvector retrieval, and LangChain tool routing for query rewriting, targeted search, and safe fallbacks that keep answers grounded.</p>
-            <div class="skill-chip-list">
-              <span>Python</span>
-              <span>FastAPI</span>
-              <span>LangChain</span>
-              <span>pgvector</span>
-              <span>OpenAI API</span>
+      <article class="case" id="proposal-ai">
+        <details>
+          <summary class="case-head">
+            <div>
+              <p class="eyebrow">NxtPlay &middot; Software Developer &middot; Nov 2026&ndash;present</p>
+              <h2>AI proposal builder for an engineering firm</h2>
+              <p class="case-summary">A utility-scale solar and storage engineering firm writes EPC proposals from large client data rooms. We&rsquo;re building a system that turns a data room into a checked proposal draft.</p>
+              <span class="case-toggle" aria-hidden="true"><span class="when-closed">Read the case study</span><span class="when-open">Close</span></span>
             </div>
-            <span class="repo-link-disabled" aria-disabled="true">Repository coming soon</span>
-          </article>
-
-          <article id="meetmind" class="project-card glass-card dark:glass-card-dark rounded-2xl p-7">
-            <img class="project-thumb" src="../images/meetmind.webp" alt="MeetMind logo: a microphone inside a chat bubble above three participant icons" width="800" height="800" loading="lazy" decoding="async">
-            <div class="cert-badge">LLM &middot; Speech</div>
-            <h2>MeetMind</h2>
-            <p>Live meeting copilot that records microphone audio, transcribes it with Groq Whisper Large V3, surfaces exactly three live suggestions per refresh, and expands clicked suggestions into meeting-ready answers.</p>
-            <div class="skill-chip-list">
-              <span>TypeScript</span>
-              <span>Speech Transcription</span>
-              <span>Prompt Workflows</span>
+            <span class="case-num" aria-hidden="true">01</span>
+          </summary>
+          <div class="case-content">
+        <figure class="case-figure">
+          <ol class="flow" aria-label="Proposal pipeline"><li><span class="flow-node"><b>Client data room</b><small>Egnyte</small></span></li><li><span class="flow-node"><b>AI file classification</b><small>LLMs on Bedrock</small></span></li><li><span class="flow-node"><b>Proposal checklist</b><small>23 items, gaps flagged</small></span></li><li class="flow-out"><span class="flow-node"><b>EPC proposal draft</b><small>engineer finishes in ~1h</small></span></li></ol>
+          <figcaption>Runs on AWS (Lambda, EKS, EC2, S3, RDS) with LLMs through Amazon Bedrock; client files sync from Egnyte.</figcaption>
+        </figure>
+            <div class="case-body">
+          <h3>Context</h3>
+          <p>An engineer used to spend about 3 hours drafting each proposal, finding the right inputs across hundreds of client files. At their salary that came to about $250&ndash;300 per proposal.</p>
+          <h3>What we&rsquo;re building</h3>
+          <ul class="bullets"><li>Syncs a client&rsquo;s data room from Egnyte and classifies every file with LLMs against a 23-item proposal-inputs checklist, flagging what&rsquo;s missing.</li><li>Drafts the EPC (engineering, procurement and construction) proposal from the classified inputs, so an engineer finishes it in about an hour.</li><li>Runs on AWS Lambda, EKS, EC2, S3 and RDS, with LLMs called through Amazon Bedrock.</li><li>My part so far: mapped 787 files across 3 sample client data rooms to the checklist, sized 95 tasks (365 story points) across 2 releases, and wrote the internal and client-facing findings reports.</li></ul>
+          <h3>Drafting time</h3>
+          <div class="compare" role="img" aria-label="Drafting a proposal fell from about 3 hours by hand to about 1 hour with the system">
+            <div class="compare-row"><span>By hand</span><span class="compare-bar"><span style="--w: 100%"></span></span><strong>3h</strong></div>
+            <div class="compare-row is-after"><span>With the system</span><span class="compare-bar"><span style="--w: 33.3%"></span></span><strong>1h</strong></div>
+          </div>
+          <h3>Results</h3>
+          <dl class="outcomes"><div><dt>per proposal, from about $250&ndash;300</dt><dd>~$75</dd></div><div><dt>items on the proposal checklist</dt><dd>23</dd></div><div><dt>files mapped in the sample data rooms</dt><dd>787</dd></div></dl>
+              <h3>Stack</h3>
+              <ul class="stack" aria-label="Stack"><li>Python</li><li>LLMs</li><li>Amazon Bedrock</li><li>Egnyte</li><li>AWS Lambda</li><li>EKS</li><li>EC2</li><li>S3</li><li>RDS</li></ul>
             </div>
-            <a href="https://github.com/VedantSawant6900/meetmind" target="_blank" rel="noopener noreferrer">View repository</a>
-          </article>
-
-          <article id="rl-maze" class="project-card glass-card dark:glass-card-dark rounded-2xl p-7">
-            <img class="project-thumb" src="../images/maze_reinforcement.webp" alt="Maze illustration with a highlighted path from start to a star goal" width="800" height="800" loading="lazy" decoding="async">
-            <div class="cert-badge">Reinforcement Learning</div>
-            <h2>Reinforcement Learning Maze Solver</h2>
-            <p>Maze-solving environment for comparing Deep Q-Networks and Q-Learning with configurable epsilon strategies, YAML-driven experiments, and saved training visualizations.</p>
-            <div class="skill-chip-list">
-              <span>Python</span>
-              <span>PyTorch</span>
-              <span>DQN</span>
-              <span>Q-Learning</span>
+          </div>
+        </details>
+      </article>
+      <article class="case" id="tariff-classifier">
+        <details>
+          <summary class="case-head">
+            <div>
+              <p class="eyebrow">NxtPlay &middot; Software Developer &middot; Nov 2026&ndash;present</p>
+              <h2>LLM tariff classifier</h2>
+              <p class="case-summary">Turning free-text product descriptions into the 10-digit codes US imports are classified under.</p>
+              <span class="case-toggle" aria-hidden="true"><span class="when-closed">Read the case study</span><span class="when-open">Close</span></span>
             </div>
-            <a href="https://github.com/VedantSawant6900/Reinforcement_Learning_Maze" target="_blank" rel="noopener noreferrer">View repository</a>
-          </article>
+            <span class="case-num" aria-hidden="true">02</span>
+          </summary>
+          <div class="case-content">
+        <figure class="case-figure">
+          <ol class="flow" aria-label="Classifier pipeline"><li><span class="flow-node"><b>Product description</b><small>input</small></span></li><li><span class="flow-node"><b>Vector search</b><small>S3 Vectors</small></span></li><li><span class="flow-node"><b>Jev reranking</b><small>candidates</small></span></li><li><span class="flow-node"><b>LLM legal review</b><small>check</small></span></li><li class="flow-out"><span class="flow-node"><b>10-digit HTS code</b><small>output</small></span></li></ol>
+          <figcaption>Classifier stages, built on AWS Lambda, SQS, DynamoDB, and S3 Vectors.</figcaption>
+        </figure>
+            <div class="case-body">
+          <h3>What I&rsquo;m doing</h3>
+          <ul class="bullets"><li>Developing an LLM HTS tariff classifier on AWS Lambda, SQS, DynamoDB, and S3 Vectors that narrows product descriptions to 10-digit US import codes using vector search, Jev reranking, and LLM legal review.</li></ul>
+          <h3>Output</h3>
+          <dl class="outcomes"><div><dt>digits in each resolved HTS code</dt><dd>10</dd></div></dl>
+              <h3>Stack</h3>
+              <ul class="stack" aria-label="Stack"><li>AWS Lambda</li><li>SQS</li><li>DynamoDB</li><li>S3 Vectors</li><li>LLMs</li></ul>
+            </div>
+          </div>
+        </details>
+      </article>
+      <article class="case" id="omop-pipelines">
+        <details>
+          <summary class="case-head">
+            <div>
+              <p class="eyebrow">Geisinger Health System &middot; Machine Learning Operations Intern &middot; 2025&ndash;2026</p>
+              <h2>Healthcare data platform on Databricks</h2>
+              <p class="case-summary">Converting Epic Clarity EHR data into the OMOP common data model, so analytics and machine learning work from one standardized source.</p>
+              <span class="case-toggle" aria-hidden="true"><span class="when-closed">Read the case study</span><span class="when-open">Close</span></span>
+            </div>
+            <span class="case-num" aria-hidden="true">03</span>
+          </summary>
+          <div class="case-content">
+        <figure class="case-figure">
+          <ol class="flow" aria-label="OMOP pipeline"><li><span class="flow-node"><b>Epic Clarity</b><small>EHR source</small></span></li><li><span class="flow-node"><b>PySpark + DLT</b><small>transform</small></span></li><li><span class="flow-node"><b>Delta Lake</b><small>storage</small></span></li><li class="flow-out"><span class="flow-node"><b>OMOP CDM</b><small>40+ tables</small></span></li></ol>
+          <figcaption>Scheduled by Databricks Workflows, deployed with Asset Bundles, refreshed incrementally every day.</figcaption>
+        </figure>
+            <div class="case-body">
+          <h3>Context</h3>
+          <p>Clinical data from Epic Clarity had to be standardized into OMOP CDM across 120+ healthcare facilities and 200M+ records, and kept current through scheduled workflows.</p>
+          <h3>What I built</h3>
+          <ul class="bullets"><li>Production ETL pipelines in PySpark with Delta Live Tables and Delta Lake that convert Clarity data into OMOP.</li><li>Incremental daily runs in place of full refreshes, using Databricks Workflows, Asset Bundles, and parameterized notebooks.</li><li>4 orchestrated Databricks jobs spanning 40+ OMOP tables and 10+ notebooks.</li><li>Validation of OMOP transformations with Databricks SQL (joins, CTEs, window functions), schema checks, and record-count reconciliation, with documented table logic.</li></ul>
+          <h3>Runtime</h3>
+          <div class="compare" role="img" aria-label="Daily runtime fell from 3 hours with full refreshes to 15 minutes with incremental runs">
+            <div class="compare-row"><span>Full refresh</span><span class="compare-bar"><span style="--w: 100%"></span></span><strong>3h</strong></div>
+            <div class="compare-row is-after"><span>Incremental</span><span class="compare-bar"><span style="--w: 8.33%"></span></span><strong>15m</strong></div>
+          </div>
+          <h3>Scale</h3>
+          <dl class="outcomes"><div><dt>records</dt><dd>200M+</dd></div><div><dt>facilities</dt><dd>120+</dd></div><div><dt>OMOP tables</dt><dd>40+</dd></div><div><dt>orchestrated jobs</dt><dd>4</dd></div></dl>
+          <h3>Also</h3>
+          <p class="note">A 1-year mortality-risk workflow with Random Forest models on demographics, body metrics, CBC, and metabolic lab values (0.94 test AUC, 0.84 recall).</p>
+              <h3>Stack</h3>
+              <ul class="stack" aria-label="Stack"><li>Python</li><li>SQL</li><li>PySpark</li><li>Spark SQL</li><li>Delta Live Tables</li><li>Delta Lake</li><li>Databricks Workflows</li><li>Asset Bundles</li><li>OMOP CDM</li></ul>
+            </div>
+          </div>
+        </details>
+      </article>
+      <article class="case" id="agentic-analytics">
+        <details>
+          <summary class="case-head">
+            <div>
+              <p class="eyebrow">Geisinger Health System &middot; Machine Learning Operations Intern &middot; 2025&ndash;2026</p>
+              <h2>Agentic analytics assistant over OMOP</h2>
+              <p class="case-summary">An internal prototype for asking the OMOP platform questions in plain English. A supervisor agent sends each question to the one tool that can answer it from a real source.</p>
+              <span class="case-toggle" aria-hidden="true"><span class="when-closed">Read the case study</span><span class="when-open">Close</span></span>
+            </div>
+            <span class="case-num" aria-hidden="true">04</span>
+          </summary>
+          <div class="case-content">
+        <figure class="case-figure">
+          <div class="route" role="group" aria-label="Agent routing: question to supervisor agent, routed to knowledge assistant, Databricks Genie, or MCP analytics tools, then a grounded answer"><div class="route-node"><span class="flow-node"><b>Question</b><small>about the data or platform</small></span></div><span class="route-stem" aria-hidden="true"></span><div class="route-node"><span class="flow-node"><b>Supervisor agent</b><small>classifies intent, routes</small></span></div><span class="route-stem" aria-hidden="true"></span><ul class="route-branches" aria-label="Routes to one of"><li><span class="flow-node"><b>Knowledge assistant</b><small>RAG over platform docs</small></span></li><li><span class="flow-node"><b>Databricks Genie</b><small>plain English &rarr; SQL</small></span></li><li><span class="flow-node"><b>MCP analytics tools</b><small>deterministic answers</small></span></li></ul><span class="route-stem" aria-hidden="true"></span><div class="route-node route-final"><span class="flow-node"><b>Grounded answer</b><small>or asks to clarify</small></span></div></div>
+          <figcaption>Retrieval, SQL generation, and fixed computations stay in separate tools, so every answer traces back to a source.</figcaption>
+        </figure>
+            <div class="case-body">
+          <h3>Context</h3>
+          <p>Once Clarity data landed in OMOP, getting an answer still meant writing SQL by hand or knowing how the pipelines worked.</p>
+          <h3>What I built</h3>
+          <ul class="bullets"><li>A supervisor agent that classifies each question&rsquo;s intent and routes it to the right tool, with a fallback that asks for clarification when no source can support an answer.</li><li>A Databricks Genie space over governed OMOP tables, so people can explore standardized clinical data without writing the first SQL query themselves.</li><li>A knowledge assistant (RAG) over internal architecture, ETL-flow, and table-logic documentation that answers how the platform works.</li><li>MCP tools for deterministic analytics, such as patients with blood-sugar spikes, mortality by age bucket, and questions that combine the two.</li><li>Orchestration with LangChain for retrieval, query rewriting, tool calling, and fallbacks.</li></ul>
+          <h3>How it was checked</h3>
+          <p>Responses were checked by hand for route choice and source consistency during prototype testing, and a person still reviewed generated SQL and results. Internal prototype, not a clinician-facing product.</p>
+              <h3>Stack</h3>
+              <ul class="stack" aria-label="Stack"><li>Python</li><li>Databricks Genie</li><li>LangChain</li><li>MCP</li><li>RAG</li><li>Databricks SQL</li><li>OMOP CDM</li></ul>
+            </div>
+          </div>
+        </details>
+      </article>
+      <article class="case" id="drug-dispenser">
+        <details>
+          <summary class="case-head">
+            <div>
+              <p class="eyebrow">Meditab Software &middot; Software Engineer &middot; 2022&ndash;2024</p>
+              <h2>Automated drug dispenser</h2>
+              <p class="case-summary">Backend and vision checks for a pharmacy robot that fills medication packs, running on 8 devices across 3 pharmacies.</p>
+              <span class="case-toggle" aria-hidden="true"><span class="when-closed">Read the case study</span><span class="when-open">Close</span></span>
+            </div>
+            <span class="case-num" aria-hidden="true">05</span>
+          </summary>
+          <div class="case-content">
+        <figure class="case-figure">
+          <ol class="flow" aria-label="Dispense and verify pipeline"><li><span class="flow-node"><b>Dispense request</b><small>prescription</small></span></li><li><span class="flow-node"><b>Dispenser backend</b><small>4 state machines</small></span></li><li><span class="flow-node"><b>Pills dropped</b><small>into the pack</small></span></li><li><span class="flow-node"><b>Detectron2 check</b><small>detect + classify pills</small></span></li><li><span class="flow-node"><b>Pack drop verified</b><small>single / none / multiple</small></span></li><li class="flow-out"><span class="flow-node"><b>Label printed</b><small>pack ready</small></span></li></ol>
+          <figcaption>Every pack is checked twice: Detectron2 confirms the pills after dispensing, and a vision check confirms the pack actually dropped, retrying if it didn&rsquo;t.</figcaption>
+        </figure>
+            <div class="case-body">
+          <h3>Context</h3>
+          <p>Pharmacies filled medication packs by hand. The robot had to do it reliably and prove each pack was right before it left the machine.</p>
+          <h3>What I built</h3>
+          <ul class="bullets"><li>The dispenser backend on 4 interdependent state machines, REST APIs, and CouchDB, including a redesign that let two state machines share one component without conflicts.</li><li>Post-dispense verification with Detectron2 object detection and classification, served by a FastAPI service (10+ endpoints) that processed 10,000+ pill images with concurrent requests, background processing, and structured metadata for training and QA.</li><li>Pack-drop verification that tells single, missing, and multiple drops apart and triggers a retry. I compared edge detection with light-intensity analysis on real samples; the intensity approach won (about 95% vs the mid-70s on target cases) and the team adopted it.</li><li>Basler and Hikvision camera integration with synchronized multi-camera capture at 30 FPS, plus calibration and lighting tuning.</li><li>A label-printing service for dispensed packs.</li><li>Release automation with GitLab CI/CD, shell scripts, and AWS across 50+ devices.</li></ul>
+          <h3>Results</h3>
+          <dl class="outcomes"><div><dt>manual dispensing time saved</dt><dd>15+ h/wk</dd></div><div><dt>devices in 3 pharmacies</dt><dd>8</dd></div><div><dt>less manual deployment work</dt><dd>80%</dd></div><div><dt>pill images processed</dt><dd>10,000+</dd></div></dl>
+              <h3>Stack</h3>
+              <ul class="stack" aria-label="Stack"><li>Python</li><li>FastAPI</li><li>REST APIs</li><li>CouchDB</li><li>Detectron2</li><li>OpenCV</li><li>Basler Pylon</li><li>GitLab CI/CD</li><li>AWS</li><li>Docker</li></ul>
+            </div>
+          </div>
+        </details>
+      </article>
+      <article class="case" id="drug-registration">
+        <details>
+          <summary class="case-head">
+            <div>
+              <p class="eyebrow">Meditab Software &middot; Software Engineer &middot; 2022&ndash;2024</p>
+              <h2>Drug registration system</h2>
+              <p class="case-summary">A separate product that measures every new drug, its dimensions, shape and weight, and stores the record in a drug database the company planned to sell.</p>
+              <span class="case-toggle" aria-hidden="true"><span class="when-closed">Read the case study</span><span class="when-open">Close</span></span>
+            </div>
+            <span class="case-num" aria-hidden="true">06</span>
+          </summary>
+          <div class="case-content">
+        <figure class="case-figure">
+          <ol class="flow" aria-label="Drug registration pipeline"><li><span class="flow-node"><b>New drug</b><small>pill sample</small></span></li><li><span class="flow-node"><b>Vision device</b><small>dimensions + shape</small></span></li><li><span class="flow-node"><b>Weighing device</b><small>weight</small></span></li><li><span class="flow-node"><b>Registration server</b><small>stores the record</small></span></li><li class="flow-out"><span class="flow-node"><b>Drug database</b><small>planned product</small></span></li></ol>
+          <figcaption>Two measuring devices feed one registration server.</figcaption>
+        </figure>
+            <div class="case-body">
+          <h3>Context</h3>
+          <p>Before a drug can be handled automatically, you need an exact physical record of it: its size, shape, and weight.</p>
+          <h3>What I built</h3>
+          <ul class="bullets"><li>The registration server that collects each drug&rsquo;s measurements from both devices and stores the record in the drug database.</li><li>The vision device: a Raspberry Pi with a Basler camera, using a backlight for dimensions and a top light for shape and surface detail. Computer vision computes dimensions to 0.01 mm precision.</li><li>Integration with the second device, which records each drug&rsquo;s weight.</li><li>Camera calibration, exposure tuning, and validation scripts that compare against reference images.</li></ul>
+          <h3>Results</h3>
+          <dl class="outcomes"><div><dt>measurement precision</dt><dd>0.01 mm</dd></div><div><dt>measuring devices</dt><dd>2</dd></div><div><dt>measurements per drug</dt><dd>3</dd></div></dl>
+              <h3>Stack</h3>
+              <ul class="stack" aria-label="Stack"><li>Python</li><li>OpenCV</li><li>Raspberry Pi</li><li>Basler Pylon</li><li>REST APIs</li><li>Linux</li></ul>
+            </div>
+          </div>
+        </details>
+      </article>
+      <article class="case" id="adherence-device">
+        <details>
+          <summary class="case-head">
+            <div>
+              <p class="eyebrow">Meditab Software &middot; Software Engineer &middot; 2022&ndash;2024</p>
+              <h2>Smart pillbox with video adherence tracking</h2>
+              <p class="case-summary">A 150-patient prototype that records each patient taking their medication on video and sends it to AWS, so every dose can be confirmed for adherence tracking and insurance claims.</p>
+              <span class="case-toggle" aria-hidden="true"><span class="when-closed">Read the case study</span><span class="when-open">Close</span></span>
+            </div>
+            <span class="case-num" aria-hidden="true">07</span>
+          </summary>
+          <div class="case-content">
+        <figure class="case-figure">
+          <ol class="flow" aria-label="Adherence pipeline"><li><span class="flow-node"><b>Device event</b><small>serial (UART)</small></span></li><li><span class="flow-node"><b>NXP board</b><small>records pill-intake video</small></span></li><li><span class="flow-node"><b>Upload to S3</b><small>MQTT for status</small></span></li><li><span class="flow-node"><b>AWS Lambda</b><small>records the dose</small></span></li><li class="flow-out"><span class="flow-node"><b>Adherence record</b><small>+ claim validation</small></span></li></ol>
+          <figcaption>From a device event over serial to a confirmed dose in the cloud.</figcaption>
+        </figure>
+            <div class="case-body">
+          <h3>Context</h3>
+          <p>A pill leaving the box doesn&rsquo;t prove a patient took it. Recording the moment of intake on video does; in healthcare this is known as video directly observed therapy (VDOT).</p>
+          <h3>What I built</h3>
+          <ul class="bullets"><li>The ingestion service on NXP boards running embedded Linux, end to end: service design, API integration, deployment, and debugging.</li><li>Serial (UART) communication with the pillbox, so a device event such as a compartment opening starts the camera and records pill-intake video.</li><li>Upload of each video to AWS S3, with MQTT for lightweight device status and commands.</li><li>AWS Lambda processing for each upload, turning it into a dose record used for adherence tracking and insurance-claim validation.</li></ul>
+          <h3>Scope</h3>
+          <dl class="outcomes"><div><dt>patients in the prototype</dt><dd>150</dd></div></dl>
+              <h3>Stack</h3>
+              <ul class="stack" aria-label="Stack"><li>Python</li><li>Embedded Linux</li><li>NXP</li><li>Serial (UART)</li><li>MQTT</li><li>AWS S3</li><li>AWS Lambda</li></ul>
+            </div>
+          </div>
+        </details>
+      </article>
 
-        </section>
-      </main>
-
-      <!-- @layout:footer -->
-      <footer class="border-t border-border/20 mt-20 py-8">
-        <div class="container flex flex-col md:flex-row items-center justify-between gap-4">
-          <p class="text-muted-foreground text-sm">&copy; 2026 Vedant Sawant</p>
-          <div class="flex gap-2">
-          <a href="https://www.linkedin.com/in/vedantsawant6900/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="inline-flex items-center justify-center rounded-md h-10 w-10 text-muted-foreground hover:text-primary transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
-          <a href="https://github.com/VedantSawant6900" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="inline-flex items-center justify-center rounded-md h-10 w-10 text-muted-foreground hover:text-primary transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg></a>
-          <a href="../contact" aria-label="Contact" class="inline-flex items-center justify-center rounded-md h-10 w-10 text-muted-foreground hover:text-primary transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-mail h-4 w-4"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg></a>
+      <section class="section" id="contact" aria-labelledby="contact-title">
+        <div class="band">
+          <svg class="band-stars" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M40 10 C41.5 21 47 26 58 28 C47 30 41.5 35 40 46 C38.5 35 33 30 22 28 C33 26 38.5 21 40 10 Z"/><path d="M74 46 C75 53 78 56 85 57 C78 58 75 61 74 68 C73 61 70 58 63 57 C70 56 73 53 74 46 Z"/><path d="M30 64 C30.6 68 32.4 70 36 70.5 C32.4 71 30.6 73 30 77 C29.4 73 27.6 71 24 70.5 C27.6 70 29.4 68 30 64 Z"/></svg>
+          <span class="annot band-note" aria-hidden="true"><svg viewBox="0 0 64 44" aria-hidden="true" focusable="false"><path d="M60 6 C 40 4, 18 14, 10 36"/><path d="M5 26 L 10 37 L 21 32"/></svg>say hi!</span>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Building something that has to work in production? Let&rsquo;s talk.</h2>
+          <p class="band-sub">Email is the fastest way to reach me.</p>
+          <div class="band-email">
+            <a class="email" id="email-address" href="mailto:vedant.sawant.6900@gmail.com">vedant.sawant.6900@gmail.com</a>
+            <button type="button" class="copy-button" data-copy-from="#email-address" hidden>Copy</button>
+          </div>
+          <div class="band-actions">
+            <a class="btn btn-primary" href="../site-assets/Vedant_Sawant_Resume.pdf" target="_blank" rel="noopener">Download resume</a>
+            <a class="btn" href="https://www.linkedin.com/in/vedantsawant6900/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="btn" href="https://github.com/VedantSawant6900" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn" href="../terminal/">Open terminal &gt;_</a>
           </div>
         </div>
-      </footer>
-      <!-- /@layout:footer -->
-    </div>
-
+      </section>
+    </main>
+    <!-- @layout:footer -->
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p class="footer-status"><span class="status-dot" aria-hidden="true"></span>San Francisco<span class="footer-clock" data-clock></span></p>
+        <p class="footer-links">
+          <a href="https://www.linkedin.com/in/vedantsawant6900/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/VedantSawant6900" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="../site-assets/Vedant_Sawant_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+          <a class="footer-quiet" href="../terminal/" title="Open the terminal">&gt;_</a>
+        </p>
+        <p class="footer-copy">&copy; 2026 Vedant Sawant</p>
+      </div>
+    </footer>
+    <!-- /@layout:footer -->
     <!-- @layout:scripts -->
-    <script src="../portfolio.js?v=27" defer></script>
+    <script src="../site-assets/site.js?v=63" defer></script>
     <!-- /@layout:scripts -->
   </body>
 </html>

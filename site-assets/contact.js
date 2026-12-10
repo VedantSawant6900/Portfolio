@@ -87,7 +87,6 @@
         ["github", "open my GitHub"],
         ["resume", "download my resume"],
         ["location", "where I am and my local time"],
-        ["availability", "what roles I'm open to"],
         ["clear", "clear the screen"],
       ].forEach(([c, d]) => print(el("span", "term-cmd", c.padEnd(13, " ")), el("span", "term-dim", d)));
     },
@@ -98,7 +97,7 @@
         ["builds", "LLM apps, data pipelines, backend services"],
         ["before", "MLOps @ Geisinger · Software Engineer @ Meditab"],
         ["edu", "M.S. Computer Science, Penn State"],
-        ["status", "open to new roles", "term-ok"],
+        ["based", "San Francisco, CA"],
       ].forEach(([key, value, tone]) => kv(key, value, tone));
     },
     async email() {
@@ -121,10 +120,6 @@
       print("San Francisco, California, United States");
       print(el("span", "term-dim", "Local time: " + localTime() + " (Pacific)"));
     },
-    availability() {
-      print(el("span", "term-ok", "● Open to opportunities"));
-      print(el("span", "term-dim", "Software, backend, data engineering, AI/LLM engineering, and MLOps roles."));
-    },
     clear() {
       screen.textContent = "";
     },
@@ -140,7 +135,6 @@
   };
   // Friendly aliases
   Object.assign(commands, {
-    hire: () => commands.availability(),
     ls: () => commands.help(),
     cv: () => commands.resume(),
     mail: () => commands.email(),
