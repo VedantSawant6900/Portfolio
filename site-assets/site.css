@@ -886,6 +886,7 @@ code,
 }
 
 .flow-vertical .flow-node {
+  min-height: 0;
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: baseline;
   gap: 0.75rem;
@@ -914,6 +915,8 @@ code,
     background-size: 100% 300%;
     animation-name: flow-y;
   }
+
+  .flow:not(.flow-vertical) .flow-node { min-height: 0; }
 }
 
 /* ---------- Route diagram (agent routing) ---------- */
@@ -1068,8 +1071,33 @@ code,
   letter-spacing: -0.03em;
 }
 
+.work-card { position: relative; }
+
 .work-card h3 a { transition: color 150ms ease; }
-.work-card h3 a:hover { color: var(--accent); }
+
+.work-card:hover h3 a,
+.work-card h3 a:focus-visible { color: var(--accent); }
+
+/* Stretch the title link over the whole card so any click opens its write-up */
+.work-card h3 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+}
+
+.work-card h3 a:focus-visible { outline: none; }
+
+.work-card h3 a:focus-visible::after {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.work-card .work-more {
+  position: relative;
+  z-index: 2;
+}
 
 .work-desc {
   margin-top: 0.85rem;
@@ -1376,7 +1404,7 @@ code,
   font-size: 1.15rem;
 }
 
-/* ---------- Case studies (Work page) ---------- */
+/* ---------- Work page (expandable write-ups) ---------- */
 .case {
   margin-top: 1.25rem;
   border: 2px solid var(--sketch-line);

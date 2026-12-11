@@ -19,7 +19,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
 // Public address of the deployed site; used for canonical, Open Graph and sitemap URLs.
 const SITE_URL = "https://vedants6900.netlify.app/";
-const ASSET_VERSION = "63";
+const ASSET_VERSION = "66";
 const THEME_LIGHT = "#f6f3ec";
 const THEME_DARK = "#13101c";
 const YEAR = 2026;
@@ -43,7 +43,7 @@ const ICONS = {
 // Primary navigation (desktop and mobile).
 const NAV = [
   { slug: "", label: "Home" },
-  { slug: "projects", label: "Case studies" },
+  { slug: "projects", label: "Work" },
   { slug: "personal-projects", label: "Projects" },
   { slug: "experience", label: "Experience" },
   { slug: "education", label: "Education" },

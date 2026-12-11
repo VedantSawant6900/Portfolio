@@ -32,7 +32,7 @@ http://localhost:3000
 ## Project Structure
 
 - `index.html` — home: intro, current work, current role, education, personal projects, contact
-- `projects/` (Case studies), `personal-projects/` (Projects), `experience/`, `education/` (degrees and certifications), `contact/` — section pages
+- `projects/` (Work), `personal-projects/` (Projects), `experience/`, `education/` (degrees and certifications), `contact/` — section pages
 - `terminal/` — hidden terminal easter egg (linked from the footer, not indexed); behavior in `site-assets/contact.js`
 - `404.html` — not-found page (Netlify serves it for unknown paths)
 - `_redirects` — Netlify redirect for the retired `/certifications/` page (now a section of `/education/`)
